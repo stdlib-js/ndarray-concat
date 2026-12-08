@@ -148,6 +148,8 @@ The function accepts the following `options`:
 
 ## Examples
 
+<!-- eslint no-undef: "error" -->
+
 ```javascript
 var discreteUniform = require( '@stdlib/random-array-discrete-uniform' );
 var ndarray = require( '@stdlib/ndarray-ctor' );
